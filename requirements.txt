@@ -1,0 +1,16 @@
+setuptools<82
+torch
+torchvision
+pillow
+pandas
+pyyaml
+hydra-core
+optuna
+pycocotools
+tensorboard
+scipy
+faster-coco-eval
+onnx
+onnxruntime
+onnxscript
+kaggle
